@@ -1,1 +1,2 @@
-Welcome to the chunreal wiki!
+# Chunreal Step-by-Step Tutorial
+Welcome to Chunreal wiki. In this step-by-step tutorial, we will demonstrate how to set up the Chunreal plugin in your Unreal Engine project, and navigate through the provided template project.
